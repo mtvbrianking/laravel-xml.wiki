@@ -1,5 +1,6 @@
 ```xml
-<xs:schema attributeFormDefault="unqualified" elementFormDefault="qualified" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+<xs:schema attributeFormDefault="unqualified" elementFormDefault="qualified" 
+    xmlns:xs="http://www.w3.org/2001/XMLSchema">
     <xs:element name="name" type="xs:string"/>
     <xs:element name="email" type="xs:string"/>
     <xs:element name="users">
